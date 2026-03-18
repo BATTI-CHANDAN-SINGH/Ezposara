@@ -1,8 +1,8 @@
-# 🤖 EzpoSura AI Robot
+# 🤖 Ezposara AI Robot
 
 ## 🚀 Overview
 
-EzpoSura AI Robot is an AI-powered robotic system designed to prevent impersonation in examinations and voting systems through real-time identity verification and intelligent monitoring.
+Ezposara AI Robot is an AI-powered robotic system designed to prevent impersonation in examinations and voting systems through real-time identity verification and intelligent monitoring.
 
 It integrates computer vision, voice interaction, and autonomous navigation to create a secure and smart authentication system.
 
@@ -65,7 +65,7 @@ Developed an AI-powered robotic system to prevent impersonation in examinations 
 ## 📂 Project Structure
 
 ```
-EzpoSura-AI-Robot/
+Ezposara-AI-Robot/
 │── dataset/                # Face dataset
 │── trainer/                # Trained model files
 │── scripts/
@@ -86,8 +86,8 @@ EzpoSura-AI-Robot/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ezposura-ai-robot.git
-cd ezposura-ai-robot
+git clone https://github.com/your-username/Ezposara-ai-robot.git
+cd Ezposara-ai-robot
 ```
 
 ### 2. Create Virtual Environment
